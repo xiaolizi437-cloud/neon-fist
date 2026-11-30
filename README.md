@@ -1,7 +1,11 @@
 # NEON FIST v2 — Volt vs Ember
 
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/xiaolizi437-cloud/neon-fist/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/xiaolizi437-cloud/neon-fist/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
 An original two-player fighting game for make.fun's "Make the best two-player
-fighting game" bounty. One screen, one keyboard, two neon street fighters.
+fighting game" bounty ([bounty page](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)). One screen, one keyboard, two neon street fighters.
 
 ## How to play
 
