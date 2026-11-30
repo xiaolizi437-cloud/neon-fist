@@ -1,49 +1,46 @@
-# NEON FIST — Volt vs Ember
+# NEON FIST v2 — Volt vs Ember
 
-[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
-[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/xiaolizi437-cloud/neon-fist/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
-[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/xiaolizi437-cloud/neon-fist/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+An original two-player fighting game for make.fun's "Make the best two-player
+fighting game" bounty. One screen, one keyboard, two neon street fighters.
 
-An original two-player fighting game, built for make.fun's
-**"Make the best two-player fighting game"** bounty: https://make.fun/bounty/best-two-player-fighting-game-20261129-1200
+## How to play
 
-Two fighters share one screen on a neon rooftop at dusk:
-**VOLT**, a lightning-fast striker, against **EMBER**, a heavy flame
-brawler. Best of 3 rounds, 90 seconds a round, first to 2 rounds wins.
+Open `game/index.html` in desktop Chrome (or run `node serve.ts` and open
+http://localhost:8080). No network, no build step, no files besides this one
+page — all sound is synthesized with Web Audio.
 
-## Play it
+- **P1 (VOLT, blue):** WASD to move and jump, **F** punch, **G** kick,
+  **H** special — Volt Rush, a lightning dash that hits three times.
+- **P2 (EMBER, red):** Arrow keys to move and jump, **K** punch, **L** kick,
+  **P** special — a fireball.
+- Hold **back** to block (blocking takes only 12% damage). **Enter** starts,
+  **Esc** pauses, **M** mutes.
 
-```sh
-node serve.ts
-# open http://localhost:8080
-```
+Best of 3 rounds, 90 seconds per round. Landing hits builds meter; a full
+meter unlocks the special. Hits freeze the action for a beat, shake the
+screen, burst sparks, and pop damage numbers. A KO plays out in slow motion
+under a giant K.O.
 
-No build step, no network requests, no libraries — just open
-`game/index.html` in a desktop browser.
+## What's in v2
 
-## Controls
+- A neon night-city arena: parallax building layers with lit windows and
+  neon signs, a glowing moon, wet-asphalt ground with fighter reflections,
+  falling rain and drifting embers.
+- Vector-drawn fighters with distinct poses for idle, walk, jump, attack,
+  block, hit and KO, plus weapon glow, a block shield arc, and a Volt Rush
+  lightning aura.
+- Heavier game feel: hit-stop, screen shake, spark bursts, delayed
+  health-bar drain with a white damage ghost, big combo counters, slow-mo KO.
+- HUD with gradient health bars, low-health flash, meter bars with MAX glow,
+  round pips, timer, and animated ROUND / FIGHT! / K.O. announcements.
+- Synthesized sounds for punches, kicks, blocks, specials, fireballs and KO,
+  plus a low bass pulse under the fight.
 
-| | Move | Jump | Block | Punch | Kick | Special |
-|---|---|---|---|---|---|---|
-| **P1 — VOLT** | A / D | W | S | F | G | H — Volt Rush |
-| **P2 — EMBER** | ← / → | ↑ | ↓ | K | L | P — Fireball |
+## Screenshots
 
-- **Enter** — start / rematch · **Esc** — pause · **M** — mute
-- Specials cost 50 meter. Meter builds when you land hits, take hits,
-  or block. Blocking only chips 12% damage.
-- VOLT is faster with a dashing multi-hit rush; EMBER hits harder and
-  throws a fireball.
-
-## Files
-
-- `game/index.html` — the whole game, one file (Canvas + Web Audio)
-- `main.ts` — hands the entry in: copies `game/` + `screenshots/` to
-  `/output` and writes `/output/dossier.json` (run with
-  `MAKEFUN_OUTPUT_DIR=out node main.ts`)
-- `vendor/makefun-game.ts` — make.fun's library, copied unchanged
-- `screenshots/` — real renders of the game (`?shot=start|play|end`)
-- `serve.ts` — tiny static server for local play
+`?shot=start` title screen, `?shot=play` mid-fight, `?shot=special` Volt
+Rush, `?shot=live` a live exchange. `?demo=1` runs an AI vs AI attract mode.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see LICENSE.
